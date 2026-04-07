@@ -2,9 +2,7 @@
 
 A premium, high-fidelity wall calendar built with **Next.js**, **Tailwind CSS**, and **Framer Motion** (inspired design) featuring dynamic theming and interactive note-taking. This project recreates the tactile feel of a physical wall calendar with modern digital conveniences.
 
-![Calendar Preview](https://img.shields.io/badge/Status-Complete-success?style=for-the-badge)
-![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-blue?style=for-the-badge&logo=tailwind-css)
+![Calendar Preview](https://res.cloudinary.com/dszoqau04/image/upload/v1775588004/2026-04-07_23-56-10_a8ukle.png)
 
 ---
 
@@ -46,8 +44,8 @@ On mobile, vertical space is at a premium. The layout was re-ordered to put the 
 
 1. **Clone the repository**:
    ```bash
-   git clone <your-repo-url>
-   cd takeuforward
+   git clone https://github.com/Prateek2111/wall-calendar-2026.git
+   cd wall-calendar-2026
    ```
 
 2. **Install dependencies**:
@@ -69,7 +67,7 @@ On mobile, vertical space is at a premium. The layout was re-ordered to put the 
 
 - `/components/Calendar.tsx`: The heart of the application, containing theme extraction, date logic, and the UI assembly.
 - `/app/globals.css`: Global styles and custom Tailwind utilities.
-- `/public/`: Image assets used for the monthly scenery.
+- `/public/`: Image assets used for the monthly scenery and preview.
 
 ---
 
@@ -78,5 +76,3 @@ The project heavily utilizes Tailwind's functional classes combined with CSS var
 - `--theme-primary`: Dominant vibrant color.
 - `--theme-bg`: Tinted background for a low-contrast, premium feel.
 - `--theme-accent`: Dark vibrant variant for better readability.
-
----
